@@ -1,0 +1,5 @@
+GOLD-GWAS is MIT licensed; see LICENSE.
+
+The pyseer_codes directory contains a historical vendoring of pyseer
+1.3.12-dev and remains subject to its Apache License 2.0; see
+pyseer_codes/LICENSE. It is not part of the GOLD-GWAS 1.1 package build.
